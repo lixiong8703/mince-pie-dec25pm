@@ -18,8 +18,8 @@ def check(line: str) -> None:
     assert 1 <= len(line) <= MAX_CHARS, len(line)
     assert "\n" not in line and line.strip() == line
     # Punchline must land at the very end, per the judge brief.
-    assert line.endswith("a seating dispute."), line
-    for required in ("counted six people, five chairs", "behind the sprouts", "quietly ate"):
+    assert line.endswith("ate the seating dispute."), line
+    for required in ("Christmas morning", "last warm mince pie behind the sprouts", "quietly ate"):
         assert required in line, required
 
 
